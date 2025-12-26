@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body {
+    background-color: rgb(254 243 199); /* slate-950 */
+    scrollbar-gutter: stable;
+    margin: 0;
+  }
+}
