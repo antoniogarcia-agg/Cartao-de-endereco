@@ -1,16 +1,38 @@
-# React + Vite
+# Cartão de Endereço
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Live Demo: https://cartao-de-endereco.vercel.app
 
-Currently, two official plugins are available:
+Aplicação desenvolvida em **React** que gera um cartão de endereço a partir de um **CEP brasileiro**, utilizando a API pública **ViaCEP**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+O usuário informa o CEP, o número do endereço e um complemento opcional. A aplicação consulta o ViaCEP e exibe os dados retornados (logradouro, bairro, cidade e UF).
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Funcionalidades
 
-## Expanding the ESLint configuration
+- Entrada de CEP com formatação automática
+- Validação de CEP com 8 dígitos
+- Consulta ao serviço ViaCEP
+- Verificação de CEP inexistente
+- Exibição de endereço completo
+- Indicador de carregamento durante a requisição
+- Exibição de mensagens de erro
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Estrutura do Projeto
+
+- **App.jsx**  
+  Mantém os estados principais da aplicação, realiza validações e executa a consulta à API.
+
+- **Inputs.jsx**  
+  Contém os campos de entrada de dados e o botão de envio.
+
+- **Outputs.jsx**  
+  Responsável pela exibição do cartão de endereço a partir dos dados recebidos.
+
+---
+
+## API Utilizada
+
+**ViaCEP**
