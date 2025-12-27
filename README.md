@@ -6,17 +6,6 @@ Aplicação desenvolvida em **React** que gera um cartão de endereço a partir 
 
 O usuário informa o CEP, o número do endereço e um complemento opcional. A aplicação consulta o ViaCEP e exibe os dados retornados (logradouro, bairro, cidade e UF).
 
----
-
-## Funcionalidades
-
-- Entrada de CEP com formatação automática
-- Validação de CEP com 8 dígitos
-- Consulta ao serviço ViaCEP
-- Verificação de CEP inexistente
-- Exibição de endereço completo
-- Indicador de carregamento durante a requisição
-- Exibição de mensagens de erro
 
 ---
 
